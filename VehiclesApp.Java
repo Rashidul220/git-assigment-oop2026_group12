@@ -45,19 +45,20 @@ class Vehicles{
   }
 
 }
-public class VehiclesApp{
+public class Main{
   public static void main(String []args){
     Vehicles motorbike=new Vehicles("Kawasaki","Black",250,2);
     Vehicles car=new Vehicles("Ford","Black",90,4);
     Vehicles truck=new Vehicles("Marcedes","Black",80,6);
     Vehicles aeroplane=new Vehicles("Airbus","White",1000,6,true);
     Vehicles boat=new Vehicles("Boat","white",50,0,false,true);
+    Vehicles helicopter = new Vehicles("Heli423", "Black", 250, 0, true);
     motorbike.accelerate();
     motorbike.details();
     car.details();
     truck.details();
     aeroplane.details();
     boat.details();
-    
+    helicopter.details();
   }
 }
