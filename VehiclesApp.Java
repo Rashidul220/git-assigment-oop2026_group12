@@ -30,6 +30,10 @@ class Vehicles{
    canswim=swim;
 
   }
+  void accelerate() {
+    speed = speed + 10;
+    System.out.println(type + " is accelerating!");
+}
   void details(){
    System.out.println("Type : "+type);
    System.out.println("Colour : "+colour);
@@ -48,6 +52,7 @@ public class VehiclesApp{
     Vehicles truck=new Vehicles("Marcedes","Black",80,6);
     Vehicles aeroplane=new Vehicles("Airbus","White",1000,6,true);
     Vehicles boat=new Vehicles("Boat","white",50,0,false,true);
+    motorbike.accelerate();
     motorbike.details();
     car.details();
     truck.details();
