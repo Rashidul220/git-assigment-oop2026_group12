@@ -54,6 +54,7 @@ public class VehiclesApp{
     Vehicles boat=new Vehicles("Boat","white",50,0,false,true);
     Vehicles helicopter = new Vehicles("Heli423", "Black", 250, 0, true);
     Vehicles bus = new Vehicles("Volvo", "Blue", 80, 6);
+Vehicles train = new Vehicles("Siemens", "White", 200, 16);
     motorbike.accelerate();
     motorbike.details();
     car.details();
@@ -62,5 +63,6 @@ public class VehiclesApp{
     boat.details();
     helicopter.details();
     bus.details();
+train.details();
   }
 }
