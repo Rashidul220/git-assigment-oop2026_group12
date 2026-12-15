@@ -53,6 +53,7 @@ public class Main{
     Vehicles aeroplane=new Vehicles("Airbus","White",1000,6,true);
     Vehicles boat=new Vehicles("Boat","white",50,0,false,true);
     Vehicles helicopter = new Vehicles("Heli423", "Black", 250, 0, true);
+    Vehicles bus = new Vehicles("Volvo", "Blue", 80, 6);
     motorbike.accelerate();
     motorbike.details();
     car.details();
@@ -60,5 +61,6 @@ public class Main{
     aeroplane.details();
     boat.details();
     helicopter.details();
+    bus.details();
   }
 }
