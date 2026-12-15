@@ -45,7 +45,7 @@ class Vehicles{
   }
 
 }
-public class Main{
+public class VehiclesApp{
   public static void main(String []args){
     Vehicles motorbike=new Vehicles("Kawasaki","Black",250,2);
     Vehicles car=new Vehicles("Ford","Black",90,4);
